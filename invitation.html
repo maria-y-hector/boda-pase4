@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Felipa&family=Great+Vibes&family=Gwendolyn:wght@400;700&family=Imbue:opsz,wght@10..100,100..900&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lugrasimo&family=Luxurious+Script&family=Monomakh&family=Oleo+Script+Swash+Caps:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Romanesco&family=Rouge+Script&family=Trocchi&display=swap');
+    </style>
+    <link rel="stylesheet" href="styles-invitation.css">
+    <title>Invitación</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <main>
+        <section class="Intro">
+            <audio id="audio" loop>
+                <source src="./Chris Stapleton - Tennessee Whiskey (Official Audio).mp3">
+            </audio>
+            <p class="intro-parrafo">Porque forman parte importante de nuestra vida, deseamos que compartan con nosotros
+                la alegría de nuestra unión.</p>
+            <div class="polaroid-1">
+                <img src="photos/nueva-polaroid.png" />
+            </div>
+        </section>
+
+        <section class="nombres">
+
+            <div class="nombre-novios">
+                <h1>María José Gutierrez Lara</h1>
+                <h1>y</h1>
+                <h1>Héctor Francisco Ramos Cervantes</h1>
+            </div>
+            <p class="parrafo">
+                Con alegría nos complace anunciar que nos casamos y queremos compartir contigo ese día tan especial.
+            </p>
+            <div class="cactus-intro">
+                <img src="./imagenes/cactus-2.png">
+            </div>
+            <h3 class="bendicion bendicion-padres">Con la bendición de dios y de nuestros padres:</h3>
+            <div class="nombres-padres">
+                <h2>Alejandrina Lara López</h2>
+                <h2>Manuela Cervantes Medina</h2>
+                <h2>Luis Fredi Gutierrez Gaxiola</h2>
+                <h2>Francisco Javier Ramos Cota</h2>
+            </div>
+            <h3 class="bendicion bendicion-padrinos">Y en compañia de nuestros padrinos de velación:</h3>
+            <div class="nombres-padrinos">
+                <h2>Guadalupe Leyva Buelna</h2>
+                <h2>Mónica Beltrán Verduzco</h2>
+                <h2>Joel Enrique Gutiérrez García</h2>
+                <h2>Cesar Gpe. Villa Cervantes</h2>
+            </div>
+        </section>
+
+        <section class="informacion">
+            <img class="informacion-fecha" src="./imagenes/fecha-sin-fondo.png" alt="" />
+
+            <section class="ubicaciones">
+                <div class="ubicaciones-ceremonia">
+                    <img src="imagenes/iglesia-3.png">
+                    <h2 class="title title-ceremonia">MISA</h2>
+                    <h3 class="ubicaciones-ceremonia-lugar">Parroquia la natividad de María</h3>
+                    <h3 class="ubicaciones-ceremonia-hora">04:00 P.M.</h3>
+                    <p class="ubicaciones-ceremonia-direccion">Hermenegildo Galeana y Victor R. Cabanillas, 81170
+                        Tamazula, Guasave Sin.</p>
+                    <a href="https://maps.app.goo.gl/54go27QYQTSGoMy99" target="_blank">
+                        <button class="ubicaciones-ceremonia-button">Ubicación</button>
+                    </a>
+                </div>
+
+                <div class="ubicaciones-recepcion">
+                    <img src="imagenes/recepcion-2.png">
+                    <h2 class="title title-recepcion">RECEPCIÓN</h2>
+                    <h3 class="ubicaciones-recepcion-lugar">Finca Armenta</h3>
+                    <h3 class="ubicaciones-recepcion-hora">07:00 P.M.</h3>
+                    <p class="ubicaciones-recepcion-direccion">La Cofradia, 81109 Guasave, Sin.</p>
+                    <a href="https://maps.app.goo.gl/bNY3ydC3wMJzspkw5" target="_blank">
+                        <button>Ubicación</button>
+                    </a>
+                    <div class="cactus-finca">
+                        <img src="./imagenes/cactus-1.png">
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="contador">
+
+            <p class="contador-leyenda">FALTAN</p>
+
+            <div class="contador-datos">
+                <div class="contador-datos-dias"></div>
+                <div class="contador-datos-horas"></div>
+                <div class="contador-datos-minutos"></div>
+                <div class="contador-datos-segundos"></div>
+                <div class="contador-datos-dias-leyenda">DÍAS</div>
+                <div class="contador-datos-horas-leyenda">HORAS</div>
+                <div class="contador-datos-minutos-leyenda">MINUTOS</div>
+                <div class="contador-datos-segundos-leyenda">SEGUNDOS</div>
+            </div>
+        </section>
+        <H3 class="title">ITINERARIO</H3>
+        <section class="itinerario">
+            <div class="itinerario-izquierda">
+                <div class="itinerario-izquierda-C1">
+                    <h3>MISA</h3>
+                    <h3>4:00 p.m.</h3>
+                </div>
+                <div class="itinerario-izquierda-C2">
+                    <img src="imagenes/copas.png" width="100px">
+                </div>
+                <div class="itinerario-izquierda-C3">
+                    <h3>CENA</h3>
+                    <h3>8:00 p.m.</h3>
+                </div>
+                <div class="itinerario-izquierda-C4">
+                    <img src="imagenes/mirrorball.png" width="150px">
+                </div>
+            </div>
+            <div class="itinerario-division">
+                <div class="itinerario-division-vertical"></div>
+                <div class="itinerario-division-horizontal-1"></div>
+                <div class="itinerario-division-horizontal-2"></div>
+                <div class="itinerario-division-horizontal-3"></div>
+                <div class="itinerario-division-horizontal-4"></div>
+            </div>
+            <div class="itinerario-derecha">
+                <div class="itinerario-derecha-C5">
+                    <img src="imagenes/anillos.png" width="120px">
+                </div>
+                <div class="itinerario-derecha-C6">
+                    <h3>RECEPCIÓN</h3>
+                    <h3> 7:00 p.m.</h3>
+                </div>
+                <div class="itinerario-derecha-C7">
+                    <img src="imagenes/platillo.png" width="120px">
+                </div>
+                <div class="itinerario-derecha-C8">
+                    <h3>BAILE</h3>
+                    <h3>9:00 p.m.</h3>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <div class="swiper mySwiper">
+
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="./photos/1.jpg" alt="imagen 1">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/2.jpg" alt="imagen 2">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/3.jpg" alt="imagen 3">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/4.jpg" alt="imagen 4">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/5.jpg" alt="imagen 5">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/6.jpg" alt="imagen 6">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/7.jpg" alt="imagen 7">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/8.jpg" alt="imagen 8">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/9.jpeg" alt="imagen 9">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./photos/10.jpg" alt="imagen 10">
+                </div>
+            </div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+
+
+        <section class="vestimenta-y-regalos">
+            <h2 class="title">
+                CÓDIGO DE VESTIMENTA
+            </h2>
+            <img class="vestimenta-imagen" src="./imagenes/vestimenta-color.png" alt="">
+            <p class="vestimenta-parrafo">
+                El color verde y blanco es exclusivo de novia y damas.
+            </p>
+
+            <p class="parrafo">
+                Su presencia es nuestro mejor regalo, pero si desean hacernos un obsequio, les agradeceriamos si lo
+                hacen en efectivo o transferencia:
+            </p>
+            <p class="regalo-cuenta">
+                4152314329275138
+            </p>
+            <p class="regalo-cuenta">
+                BBVA
+            </p>
+            <p class="regalo-cuenta">
+                Héctor Francisco Ramos Cervantes.
+            </p>
+        </section>
+
+        <section class="confirmacion">
+            <h2 class="title">CONFIRMACIÓN</h2>
+
+            <h3>Hemos reservado para usted un</h3>
+            <div class="confirmacion-pase">
+                <img src="./imagenes/pase.png">
+            </div>
+            <h3 class="pase">Pase para 4</h3>
+
+            <p> Agradecemos confirmar su asistencia antes del 12 de noviembre </p>
+
+            <h3 class="enfasis">NO NIÑOS</h3>
+            <p>Aunque apreciamos a sus pequeños, hemos decidido celebrar este
+                momento sin niños. ¡Agradecemos su comprensión!
+            </p>
+
+            <form class="confirmacion-formulario" method="post" name="confirmacion-formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre..." required>
+
+                <label for="input-confirmacion">¿Podrás asistir?</label>
+                <select name="confirmacion" id="input-confirmacion">
+                    <option value="si">Si, asistiré</option>
+                    <option value="no">No, lo siento</option>
+                </select>
+
+                <label for="input-mensaje">Mensaje:</label>
+                <textarea id="input-mensaje" name="mensaje" placeholder="Escribe tu mensaje o buenos deseos"
+                    rows="5"></textarea>
+
+                <button type="submit" class="boton-confirmacion">CONFIRMAR</button>
+
+            </form>
+
+            <dialog id="confirmacion-dialog">
+                <h3>¡Gracias por confirmar tu asistencia!</h3>
+                <p>Estamos emocionados de celebrar este día especial contigo.</p>
+                <form method="dialog">
+                    <button class="recargar">Cerrar</button>
+                </form>
+            </dialog>
+            <dialog id="error-dialog">
+                <h3>Error</h3>
+                <p>Error al enviar el formulario. Por favor, intentalo más tarde</p>
+                <form method="dialog">
+                    <button>Cerrar</button>
+                </form>
+            </dialog>
+
+        </section>
+        <div class="ultima-foto">
+            <img src="./photos/11.jpg">
+
+        </div>
+
+        <footer>
+            <div>
+                <p>©2025 Derechos Reservados Maria Lara y Hector Ramos</p>
+                <p>Sitio generado por José Carlos Sotelo y Maria Nohemi Sotelo</p>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script-invitation.js"></script>
+</body>
+
+</html>
